@@ -31,8 +31,8 @@ EVM testnet deployments, DEX liquidity and swaps, meme community projects, tradi
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=commandku&show_icons=true&theme=tokyonight)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=commandku&layout=compact&theme=tokyonight)
+![GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=commandku&show_icons=true&theme=tokyonight)
+![Top languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=commandku&layout=compact&theme=tokyonight)
 
 </div>
 
