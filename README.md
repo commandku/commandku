@@ -2,10 +2,9 @@
 
 # Hi, I am Winata Grace Aurier
 
-Builder and trader from Cianjur, Indonesia. I explore testnets, deploy community tokens, and learn in public.
+Exploring testnets, community tokens, and learning in public.
 
 [![X](https://img.shields.io/badge/X-0xGracetyn-black?style=for-the-badge&logo=x)](https://x.com/0xGracetyn)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mrhvap-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mrhvap/)
 
 </div>
 
