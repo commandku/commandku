@@ -2,6 +2,8 @@
 
 # Hi, I am Winata Grace Aurier
 
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=B79CFF&center=true&vCenter=true&width=500&lines=Exploring+testnets;Community+meme+tokens;Learning+in+public)
+
 Exploring testnets, community tokens, and learning in public.
 
 [![X](https://img.shields.io/badge/X-0xGracetyn-black?style=for-the-badge&logo=x)](https://x.com/0xGracetyn)
@@ -33,6 +35,8 @@ EVM testnet deployments, DEX liquidity and swaps, meme community projects, tradi
 
 ![GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=commandku&show_icons=true&theme=tokyonight)
 ![Top languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=commandku&layout=compact&theme=tokyonight)
+
+![Streak](https://streak-stats.demolab.com?user=commandku&theme=tokyonight)
 
 </div>
 
