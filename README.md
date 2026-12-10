@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I am Muhammad Rafiqurrahman Hidayat
+# Hi, I am Winata Grace Aurier
 
 Builder and trader from Cianjur, Indonesia. I explore testnets, deploy community tokens, and learn in public.
 
