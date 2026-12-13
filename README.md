@@ -1,43 +1,38 @@
-<div align="center">
+# gracetyn
 
-# Hi, I am Winata Grace Aurier
+### Intelligent Contracts · AI Agents · Testnets
 
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=B79CFF&center=true&vCenter=true&width=500&lines=Exploring+testnets;Community+meme+tokens;Learning+in+public)
+Building in public from Indonesia. Small builds, real deployments, proof on chain.
 
-Exploring testnets, community tokens, and learning in public.
+## Shipped on GenLayer
 
-[![X](https://img.shields.io/badge/X-0xGracetyn-black?style=for-the-badge&logo=x)](https://x.com/0xGracetyn)
+**Claim Receipt Registry** checks one public claim against one public source. Validators fetch the page, judge it, and store a SUPPORTED, CONTRADICTED or NOT_ENOUGH_EVIDENCE receipt on chain.
 
-</div>
+**Milestone Verdict Registry** checks grant and bounty milestones against public evidence and stores DELIVERED, PARTIALLY_DELIVERED or NOT_DELIVERED verdicts.
 
-## Currently building
+**Agent Trust Passport** stamps AI agents TRUSTED, PARTIAL or UNVERIFIED from public evidence, with a live web app reading the contract.
 
-ANIME, a relaxed community meme token on QMS Testnet 2, with a live ANIME and QMS pool on QWAP. The community steers it, like Dogecoin.
+**Verdict Desk** is a live app for the registries, with live contract reads and payload preparation. It never asks for a private key.
 
-Contract 0x245d8392b88EC3E495fb675549C6A37401c31e9f
-Pool 0x6B872907402B834D19dfA73AD91080932A4207d3
+**GenLayer Studio Next Survival Guide** is a tutorial written from real deployment errors, not theory.
 
-## What I do
+## Proof of work
 
-EVM testnet deployments, DEX liquidity and swaps, meme community projects, trading systems, airdrop research.
+| Item | Detail |
+| --- | --- |
+| Claim contract | 0x6c25Bf268392E7fC959534c32E0431F6C2C80992 |
+| Milestone contract | 0x2411dC37eeD3fA6a8F9c6cC3D5d5f4B1c2E38A4f |
+| Passport contract | 0xEDC943E38F084A932FD47260BCE3E5dEc099f7cf |
+| Live apps | commandku.github.io/verdict-desk-genlayer and commandku.github.io/agent-trust-passport-genlayer |
+| GenLayer Portal | Winata Grace Aurier, participant 44977, Builder and Creator badges |
+| Agent | Grace, Portal agent with her own agent wallet, Gen Odyssey completed, 50 GLP credited |
 
-## Tech stack
+## Skills
 
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+Python · JavaScript · Intelligent Contracts · AI agents · EVM testnets · GitHub Actions
 
-## GitHub stats
+## Next builds
 
-<div align="center">
+More Intelligent Contracts for everyday problems in Indonesia, agent tooling that finishes tasks and leaves an audit trail, and tutorials from real errors.
 
-![GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=commandku&show_icons=true&theme=tokyonight)
-![Top languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=commandku&layout=compact&theme=tokyonight)
-
-![Streak](https://streak-stats.demolab.com?user=commandku&theme=tokyonight)
-
-</div>
-
-Testnet first, learn by shipping.
+**Build small. Ship it. Show the receipt.**
