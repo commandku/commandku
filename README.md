@@ -1,8 +1,14 @@
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:10B981&height=180&section=header&text=gracetyn&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Intelligent%20Contracts%20%C2%B7%20AI%20Agents%20%C2%B7%20Testnets&descAlignY=58&descSize=18)
+
+![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2600&pause=900&color=10B981&center=true&vCenter=true&width=700&lines=Winata+Grace+Aurier;Intelligent+Contracts;AI+Agents;Building+in+public+from+Indonesia)
+
 # gracetyn
 
 ### Intelligent Contracts · AI Agents · Testnets
 
 Building in public from Indonesia. Small builds, real deployments, proof on chain.
+
+![X](https://img.shields.io/badge/X-%400xGracetyn-000000?style=for-the-badge&logo=x&logoColor=white) ![GenLayer](https://img.shields.io/badge/GenLayer-Builder-7C3AED?style=for-the-badge) ![Portal](https://img.shields.io/badge/Portal-participant%2044977-111827?style=for-the-badge)
 
 ## Shipped on GenLayer
 
@@ -29,10 +35,21 @@ Building in public from Indonesia. Small builds, real deployments, proof on chai
 
 ## Skills
 
-Python · JavaScript · Intelligent Contracts · AI agents · EVM testnets · GitHub Actions
+![skills](https://skillicons.dev/icons?i=py,js,html,css,git,github,linux,vscode&theme=dark)
+
+## GitHub stats
+
+![stats](https://github-readme-stats.vercel.app/api?username=commandku&show_icons=true&theme=tokyonight&hide_border=true)
+![languages](https://github-readme-stats.vercel.app/api/top-langs/?username=commandku&layout=compact&theme=tokyonight&hide_border=true)
+
+![streak](https://streak-stats.demolab.com?user=commandku&theme=tokyonight&hide_border=true)
+
+![activity](https://github-readme-activity-graph.vercel.app/graph?username=commandku&theme=tokyo-night&hide_border=true)
 
 ## Next builds
 
 More Intelligent Contracts for everyday problems in Indonesia, agent tooling that finishes tasks and leaves an audit trail, and tutorials from real errors.
 
 **Build small. Ship it. Show the receipt.**
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:10B981,100:7C3AED&height=90&section=footer)
