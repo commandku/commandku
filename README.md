@@ -46,7 +46,6 @@ Exploring testnets, AI agents and intelligent contracts in general. GenLayer is 
 
 ![streak](https://streak-stats.demolab.com?user=commandku&theme=tokyonight&hide_border=true)
 
-![activity](https://github-readme-activity-graph.vercel.app/graph?username=commandku&theme=tokyo-night&hide_border=true)
 
 ## Next builds
 
