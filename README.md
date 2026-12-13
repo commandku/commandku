@@ -1,16 +1,18 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:10B981&height=180&section=header&text=gracetyn&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Intelligent%20Contracts%20%C2%B7%20AI%20Agents%20%C2%B7%20Testnets&descAlignY=58&descSize=18)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:10B981&height=180&section=header&text=gracetyn&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web3%20builder%20exploring%20testnets&descAlignY=58&descSize=18)
 
-![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2600&pause=900&color=10B981&center=true&vCenter=true&width=700&lines=Winata+Grace+Aurier;Intelligent+Contracts;AI+Agents;Building+in+public+from+Indonesia)
+![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2600&pause=900&color=10B981&center=true&vCenter=true&width=700&lines=Web3+builder+exploring+testnets;AI+agents;Intelligent+contracts;Building+in+public+from+Indonesia)
 
 # gracetyn
 
-### Intelligent Contracts · AI Agents · Testnets
+### Web3 Builder · AI Agents · Intelligent Contracts · Testnets
 
 Building in public from Indonesia. Small builds, real deployments, proof on chain.
 
 ![X](https://img.shields.io/badge/X-%400xGracetyn-000000?style=for-the-badge&logo=x&logoColor=white) ![GenLayer](https://img.shields.io/badge/GenLayer-Builder-7C3AED?style=for-the-badge) ![Portal](https://img.shields.io/badge/Portal-participant%2044977-111827?style=for-the-badge)
 
-## Shipped on GenLayer
+## Currently building
+
+Exploring testnets, AI agents and intelligent contracts in general. GenLayer is one of the testnets being explored, and these are examples shipped there:
 
 **Claim Receipt Registry** checks one public claim against one public source. Validators fetch the page, judge it, and store a SUPPORTED, CONTRADICTED or NOT_ENOUGH_EVIDENCE receipt on chain.
 
@@ -48,7 +50,7 @@ Building in public from Indonesia. Small builds, real deployments, proof on chai
 
 ## Next builds
 
-More Intelligent Contracts for everyday problems in Indonesia, agent tooling that finishes tasks and leaves an audit trail, and tutorials from real errors.
+More intelligent contracts for everyday problems in Indonesia, agent tooling that finishes tasks and leaves an audit trail, and tutorials from real errors across the testnets I explore.
 
 **Build small. Ship it. Show the receipt.**
 
