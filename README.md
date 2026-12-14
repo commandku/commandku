@@ -24,6 +24,18 @@ Exploring testnets, AI agents and intelligent contracts in general. GenLayer is 
 
 **GenLayer Studio Next Survival Guide** is a tutorial written from real deployment errors, not theory.
 
+## Agent skills
+
+Small paid agent skills on Agensi, built from real builder and trader problems. Read only first, no keys, no hype. Creator profile: https://www.agensi.io/creators/gracetyn
+
+**Prop Firm Hidden Rules Audit, check before you buy** helps your agent read public prop firm rules, terms, FAQ, and checkout details, then show the trapped payout buffer, consistency rule, trailing drawdown, payout cap, waiting period, and real profit needed before your first payout. Fictional example: a 10000 dollar account priced at 299 dollars traps a 600 dollar buffer and needs 700 dollars of funded profit before the first payout request, while buyer cash at that point is 80 dollars after an 80 percent split before other stated fees. https://www.agensi.io/skills/prop-firm-hidden-rules-audit-check-before-you-buy
+
+**Airdrop Scorecard, farm or skip it** scores an airdrop or testnet campaign from official facts, checks community allocation, snapshot risk, KYC, deposit, gas, and time cost, then returns a light gas, hold, or skip verdict with reasons and missing facts. No airdrop promise. https://www.agensi.io/skills/airdrop-scorecard-farm-or-skip-it
+
+**Builder Proof Dashboard, turn work into proof** turns scattered projects, submission status, milestones, and public evidence links into one clean HTML proof page you can open, share, and print. Offline generator included. https://www.agensi.io/skills/builder-proof-dashboard-turn-work-into-proof
+
+**GenLayer Verdict Desk, claim receipt audit** reads a finalized GenLayer claim receipt directly from Studio Next and returns the claim, verdict, evidence, and source in a clean audit summary. Read only script included, no keys. https://www.agensi.io/skills/genlayer-verdict-desk-claim-receipt-audit
+
 ## Proof of work
 
 | Item | Detail |
